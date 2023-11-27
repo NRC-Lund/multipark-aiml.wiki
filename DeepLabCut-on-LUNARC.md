@@ -1,6 +1,9 @@
-[DeepLabCut](https://deeplabcut.github.io/DeepLabCut/README.html) is a toolbox for markerless pose estimation of animals performing various behaviors.
+[DeepLabCut](https://deeplabcut.github.io/DeepLabCut/README.html) is a toolbox for markerless pose estimation of animals performing various behaviors. [LUNARC](https://www.lunarc.lu.se) is the Center for Scientific and Technical Computing at Lund University. It is a part of the National Academic Infrastructure for Supercomputing in Sweden ([NAISS](https://supr.naiss.se)).
 
-[LUNARC](https://www.lunarc.lu.se) is the Center for Scientific and Technical Computing at Lund University. It is a part of the National Academic Infrastructure for Supercomputing in Sweden ([NAISS](https://supr.naiss.se)). All researchers at LU can apply to use LUNARC resources for free, including several very expensive NVIDIA A100 GPUs. However, the MultiPark AI/ML platform already has an active project that MultiPark researchers can join without writing their own application. You still have to jump through the following hoops, though:
+
+## Getting access to LUNARC
+
+All researchers at LU can apply to use LUNARC resources for free, including several very expensive NVIDIA A100 GPUs. However, the MultiPark AI/ML platform already has an active project that MultiPark researchers can join without writing their own application. You still have to jump through the following hoops, though:
 
 - To get access to the LUNARC resource [COSMOS](https://www.lunarc.lu.se/systems/cosmos/), you need a LUNARC account. [Here is a guide](https://www.lunarc.lu.se/getting-access/how-to-get-access/) made by the Lunarc folks for setting up an account, and it consists of four steps:
     1. Create a SUPR user account.
@@ -13,3 +16,24 @@
     1. [Create a password](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/login_password/)
     2. [Activating Pocket Pass authenticator](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/authenticator_howto/)
 - Now you are ready to log in. I recommend using the [virtual desktop](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/using_hpc_desktop/), but you can also log in with just a [terminal](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/login_howto/).
+
+
+## Testing DeepLabCut
+
+LUNARC uses a [module system](https://lunarc-documentation.readthedocs.io/en/latest/manual/manual_modules/) to dynamically load pre-installed software. To load the DeepLabCut module, you need to open a terminal and issue the following commands:
+```
+ml GCC/11.3.0
+ml OpenMPI/4.1.4
+ml DeepLabCut/2.3.6-CUDA-11.7.0
+```
+To try if DeepLabCut is properly installed you can start Python:
+```
+python
+```
+and then, within Python, import the DeepLabCut module:
+```
+import deeplabcut
+```
+It should now tell you that DLC 2.3.6 is loaded.
+
+Note that DLC is installed without a graphical user interface. You therefore need to label your images on a different computer and then copy your project to COSMOS.
