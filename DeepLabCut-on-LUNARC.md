@@ -37,3 +37,8 @@ import deeplabcut
 It should now tell you that DLC 2.3.6 is loaded.
 
 Note that DLC is installed without a graphical user interface. You therefore need to label your images on a different computer and then copy your project to COSMOS.
+
+
+## Running DeepLabCut on an NVIDIA A100 GPU node
+
+When running DLC directly in the terminal, like we did above, we run it on the "login" node, which does not give access to the GPU:s.
