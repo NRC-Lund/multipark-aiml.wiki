@@ -41,4 +41,8 @@ Note that DLC is installed without a graphical user interface. You therefore nee
 
 ## Running DeepLabCut on an NVIDIA A100 GPU node
 
-When running DLC directly in the terminal, like we did above, we run it on the "login" node, which does not give access to the GPU:s.
+When running DLC directly in the terminal – like we did above – we run it on the "login" node, which does not give access to the GPU:s. To run it on the GPU:s, we need to submit the job through the resource manager [SLURM](https://lunarc-documentation.readthedocs.io/en/latest/manual/manual_intro/). This is done in 3 steps:
+
+1. Write a Python script that does what you want.
+2. Write a shell script that calls the Python script and also sets up the appropriate environment (like loading the DLC module).
+3. Execute the shell script with the `sbatch` command.
