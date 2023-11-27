@@ -74,4 +74,4 @@ To submit the job to SLURM, type
 ```
 sbatch train.sh
 ```
-The information that normally would be output to the terminal, will instead be written to the files `result_%j.out` and `result_%j.err`, where `%j` is the ID number of the job.
+The information that normally would be output to the terminal will instead be written to the files `result_%j.out` and `result_%j.err`, where `%j` is the ID number of the job.
