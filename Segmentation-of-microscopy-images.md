@@ -1,7 +1,11 @@
 
-### Getting started
+## Getting started
 
-* E-mail Pär Halje to get a login to the server alap700.srv.lu.se.
+### Option 1 - using the server Miman (requires no installation)
+
+The necessary environment is already set up on the Linux server Miman (alap700.srv.lu.se), which is managed by Pär Halje.
+
+* E-mail Pär Halje to get a login to the server.
 
 * Using a terminal, login to the server:
 
@@ -18,9 +22,32 @@ source /srv/data/Resources/Python/anaconda3/bin/activate
 conda activate multipark
 </pre>
 
-Now you are ready to do image segmentation!
 
-### Example: Segmenting TH-stained cells in substantia nigra
+### Option 2 - run on a local computer
+
+* Download the Python scripts from this GitHub repository, for example by using the git command:
+
+<pre>git clone https://github.com/NRC-Lund/multipark-aiml.git</pre>
+
+* Create a Python environment, for example by using Anaconda:
+
+<pre>conda create -n multipark python=3.11</pre>
+
+This will create a new environment called "multipark" using Python version 3.11.
+
+* Activate the environment and install the necessary packages:
+
+<pre>
+conda activate multipark
+pip install --upgrade pip
+pip install -r ./multipark-aiml/image-segmentation/requirements.txt
+</pre>
+
+
+### Option 3 - use the LUNARC GPU cluster COSMOS
+
+
+## Example: Segmenting TH-stained cells in substantia nigra
 Below is an example showing how to use a model trained on identifying TH-stained cells in substantia nigra:
 
 <pre>
