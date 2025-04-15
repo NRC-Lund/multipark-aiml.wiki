@@ -46,6 +46,8 @@ pip install -r ./multipark-aiml/image-segmentation/requirements.txt
 
 ### Option 3 - use the LUNARC GPU cluster COSMOS
 
+* Please follow this [guide](https://github.com/NRC-Lund/multipark-aiml/wiki/LUNARC) to get access to COSMOS.
+
 
 ## Example: Segmenting TH-stained cells in substantia nigra
 Below is an example showing how to use a model trained on identifying TH-stained cells in substantia nigra:
