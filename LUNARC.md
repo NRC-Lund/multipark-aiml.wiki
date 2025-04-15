@@ -11,3 +11,6 @@ LUNARC is the Lund University branch of the National Academic Infrastructure for
     1. [Create a password](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/login_password/)
     2. [Activating Pocket Pass authenticator](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/authenticator_howto/)
 - Now you are ready to log in. I recommend using the [virtual desktop](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/using_hpc_desktop/), but you can also log in with just a [terminal](https://lunarc-documentation.readthedocs.io/en/latest/getting_started/login_howto/).
+
+Note that MultiPark has a shared folder `/lunarc/nobackup/projects/multipark-aiml`. This is the best place to store resources that are shared by several users. The total quota is 1 TB.
+
