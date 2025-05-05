@@ -4,7 +4,7 @@ LUNARC is the Lund University branch of the National Academic Infrastructure for
     1. Create a SUPR user account.
     2. Accept the user agreement.
     3. Request for membership in an existing NAISS project.
-        - Here, you should specify project [LU 2025/17-21](https://supr.naiss.se/project/34033/), which is the MultiPark AI/ML project. I (Pär Halje) will be notified through the NAISS system, but you can also send me an email to let me know who you are and what you are up to.
+        - Here, you should specify project [LU 2024/7-46](https://supr.naiss.se/project/30402/), which is the MultiPark AI/ML project. I (Pär Halje) will be notified through the NAISS system, but you can also send me an email to let me know who you are and what you are up to.
     4. Apply for a LUNARC account.
         - In my experience, it can take a few days before they set up your account.
 - When you have your LUNARC account, you need to set up a password and install an app on your phone for two-factor authentication. Here are guides for that:
