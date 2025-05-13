@@ -88,7 +88,7 @@ conda activate image-segmentation
 # run
 python ~/multipark-aiml/image-segmentation/train_yolo.py \
  --dataset-dir './th-cells/datasets/th-stained-dopamine-neurons-3' \
- --model './models/th-stained-dopamine-neurons-v3-medium.pt'
+ --model '/lunarc/nobackup/projects/multipark-aiml/ImageSegmentation/models/th-stained-dopamine-neurons-v3-medium-exported.pt'
 </pre>
 
 * Commit the task to the COSMOS queuing system:
