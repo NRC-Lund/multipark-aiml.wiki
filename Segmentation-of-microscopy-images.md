@@ -63,7 +63,7 @@ pip install --upgrade pip
 pip install -r ./multipark-aiml/image-segmentation/requirements.txt
 </pre>
 
-* Create a shell script `mytask.sh` with the following content (see the LUNARC docs for more info):
+* Create a shell script `mytask.sh` with the following content (see the [LUNARC documentation](https://lunarc-documentation.readthedocs.io/en/latest/manual/submitting_jobs/manual_specifying_requirements/#accessing-gpus-in-the-lu-partition) for explanations):
 
 <pre>
 #!/bin/bash
