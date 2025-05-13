@@ -77,7 +77,7 @@ sbatch mytask.sh
 
 ### Option 3 - using the server Miman (requires no installation)
 
-The necessary environment is already set up on the Linux server Miman (alap700.srv.lu.se), which is managed by Pär Halje.
+The necessary environment is already set up on the Linux server Miman (alap700.srv.lu.se), which is managed by Pär Halje. This server has no GPUs, so it is not good for training, but it works fine for inference.
 
 * E-mail Pär Halje to get a login to the server.
 
