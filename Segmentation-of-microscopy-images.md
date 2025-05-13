@@ -31,14 +31,14 @@ conda activate multipark
 
 * Create a Python environment, for example by using Anaconda:
 
-<pre>conda create -n multipark python=3.11</pre>
+<pre>conda create -n image-segmentation python=3.11</pre>
 
-This will create a new environment called "multipark" using Python version 3.11.
+This will create a new environment called "image-segmentation" using Python version 3.11.
 
 * Activate the environment and install the necessary packages:
 
 <pre>
-conda activate multipark
+conda activate image-segmentation
 pip install --upgrade pip
 pip install -r ./multipark-aiml/image-segmentation/requirements.txt
 </pre>
@@ -48,6 +48,54 @@ pip install -r ./multipark-aiml/image-segmentation/requirements.txt
 
 * Please follow this [guide](https://github.com/NRC-Lund/multipark-aiml/wiki/LUNARC) to get access to COSMOS.
 
+* Download the Python scripts from this GitHub repository, for example by using the git command:
+
+<pre>git clone https://github.com/NRC-Lund/multipark-aiml.git</pre>
+
+* Create a conda environment
+
+<pre>
+module load Anaconda3
+source config_conda.sh
+conda create -n image-segmentation python=3.11
+conda activate image-segmentation
+pip install --upgrade pip
+pip install -r ./multipark-aiml/image-segmentation/requirements.txt
+</pre>
+
+* Create a shell script `mytask.sh` with the following content (see the LUNARC docs for more info):
+
+<pre>
+#!/bin/bash
+
+# wall time
+#SBATCH -t 00:50:00
+
+# output and error file
+#SBATCH -o result_%j.out
+#SBATCH -e result_%j.err
+#SBATCH -p gpua100
+
+cat $0
+
+# module load statements
+module load Anaconda3
+source config_conda.sh
+
+# python environment
+conda activate image-segmentation
+
+# run
+python ~/multipark-aiml/image-segmentation/train_yolo.py \
+ --dataset-dir './th-cells/datasets/th-stained-dopamine-neurons-3' \
+ --model './models/th-stained-dopamine-neurons-v3-medium.pt'
+</pre>
+
+* Commit the task to the COSMOS queuing system:
+
+<pre>
+sbatch mytask.sh
+</pre>
 
 ## Example: Segmenting TH-stained cells in substantia nigra
 Below is an example showing how to use a model trained on identifying TH-stained cells in substantia nigra:
