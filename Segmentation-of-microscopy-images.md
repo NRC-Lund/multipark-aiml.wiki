@@ -1,29 +1,7 @@
 
 ## Getting started
 
-### Option 1 - using the server Miman (requires no installation)
-
-The necessary environment is already set up on the Linux server Miman (alap700.srv.lu.se), which is managed by Pär Halje.
-
-* E-mail Pär Halje to get a login to the server.
-
-* Using a terminal, login to the server:
-
-<pre>ssh alap700.srv.lu.se</pre>
-
-* Go to the correct folder:
-
-<pre>cd /srv/data/Analysis/ImageSegmentation</pre>
-
-* Activate the Python environment: 
-
-<pre>
-source /srv/data/Resources/Python/anaconda3/bin/activate
-conda activate multipark
-</pre>
-
-
-### Option 2 - run on a local computer
+### Option 1 - run on a local computer
 
 * Download the Python scripts from this GitHub repository, for example by using the git command:
 
@@ -44,7 +22,7 @@ pip install -r ./multipark-aiml/image-segmentation/requirements.txt
 </pre>
 
 
-### Option 3 - use the LUNARC GPU cluster COSMOS
+### Option 2 - use the LUNARC GPU cluster COSMOS
 
 * Please follow this [guide](https://github.com/NRC-Lund/multipark-aiml/wiki/LUNARC) to get access to COSMOS.
 
@@ -96,6 +74,28 @@ python ~/multipark-aiml/image-segmentation/train_yolo.py \
 <pre>
 sbatch mytask.sh
 </pre>
+
+### Option 3 - using the server Miman (requires no installation)
+
+The necessary environment is already set up on the Linux server Miman (alap700.srv.lu.se), which is managed by Pär Halje.
+
+* E-mail Pär Halje to get a login to the server.
+
+* Using a terminal, login to the server:
+
+<pre>ssh alap700.srv.lu.se</pre>
+
+* Go to the correct folder:
+
+<pre>cd /srv/data/Analysis/ImageSegmentation</pre>
+
+* Activate the Python environment: 
+
+<pre>
+source /srv/data/Resources/Python/anaconda3/bin/activate
+conda activate multipark
+</pre>
+
 
 ## Example: Segmenting TH-stained cells in substantia nigra
 Below is an example showing how to use a model trained on identifying TH-stained cells in substantia nigra:
